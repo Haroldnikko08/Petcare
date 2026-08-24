@@ -1,0 +1,14 @@
+# Database credentials
+conn.php
+
+# Debug/log files
+*.log
+debug_log.txt
+
+# User uploaded files
+uploads/pets/*
+uploads/profile/*
+
+# Keep empty upload folders
+!uploads/pets/.gitkeep
+!uploads/profile/.gitkeep
